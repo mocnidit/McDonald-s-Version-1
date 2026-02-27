@@ -1,0 +1,5 @@
+{
+  "name": "McDonald's Digital Experience",
+  "description": "A high-converting, modern digital storefront for McDonald's featuring interactive menus, exclusive deals, and loyalty rewards.",
+  "requestFramePermissions": ["geolocation"]
+}
